@@ -3,7 +3,7 @@ roposed solution for NVIDIA driver stability issues (Release 595.xx) using Hardw
 # 技術提案：AI 驅動程式之物理感測器回饋校驗架構
 # Technical Proposal: Physical Sensor Feedback Loop for AI-Generated Drivers
 
-**Author:** [你的名字/ID]
+**Author:** [劉旻承]
 **Date:** March 1, 2026
 **Status:** Submitted to NVIDIA CEO (Jensen Huang) via Email.
 
